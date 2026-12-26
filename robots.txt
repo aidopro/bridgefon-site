@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bridgefon.com/sitemap.xml
